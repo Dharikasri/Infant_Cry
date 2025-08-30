@@ -1,0 +1,15 @@
+tensorflow==2.12.0
+tensorflowjs==4.6.0
+numpy==1.23.5
+librosa==0.10.1
+soundfile==0.12.1
+notebook==7.2.2
+matplotlib==3.7.5
+Pillow==10.4.0
+pyparsing==3.1.4
+scikit-learn==1.2.2
+kiwisolver==1.4.7
+numpy==1.23.5
+pandas==1.5.3
+cycler==0.11.0
+
