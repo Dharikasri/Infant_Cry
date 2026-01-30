@@ -1,4 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
-baby-cry-sense-dataset.zip
+
+# Datasets
 Baby Cry Dataset/
-infantcry_env/
+Baby Cry Dataset Split/
+*.zip
+*.wav
+*.mp3
+
+# Model files
+*.keras
+*.h5
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+ 0.10
